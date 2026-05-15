@@ -3,7 +3,10 @@ RAG企业内部知识库问答Agent系统 - 配置文件
 包含数据库、阿里千问API、Chroma向量库等所有配置项
 """
 import os
+from dotenv import load_dotenv
 
+# 自动查找当前目录或其父目录中的 .env 文件并加载
+load_dotenv()
 
 class Config:
     """全局配置类，所有配置项集中管理"""
