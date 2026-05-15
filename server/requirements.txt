@@ -1,0 +1,32 @@
+# Flask 框架及扩展
+Flask==3.0.0
+flask-cors==4.0.0
+
+# LangChain 核心库
+langchain==0.2.0
+langchain-core==0.2.0
+langchain-community==0.2.0
+
+# 向量数据库 Chroma
+chromadb==0.4.22
+
+# 阿里千问大模型（DashScope）
+dashscope==1.17.0
+
+# JWT 认证
+PyJWT==2.8.0
+
+# MySQL 数据库驱动
+PyMySQL==1.1.0
+DBUtils==3.0.3
+
+# 密码加密
+# hashlib 是Python标准库，无需安装
+
+# 工具库
+requests==2.31.0
+python-dotenv==1.0.0
+
+# 文档解析（Word、PDF）
+python-docx==0.8.11
+PyPDF2==3.0.1
